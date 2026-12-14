@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="darkBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2f3136" />
+      <stop offset="50%" stop-color="#1e1f22" />
+      <stop offset="100%" stop-color="#111214" />
+    </linearGradient>
+    
+    <linearGradient id="emblemTech" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a3a6ac" />
+      <stop offset="100%" stop-color="#585b62" />
+    </linearGradient>
+
+    <filter id="premiumShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#000000" flood-opacity="0.7"/>
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" rx="128" fill="url(#darkBg)" filter="url(#premiumShadow)"/>
+  
+  <rect x="2" y="2" width="508" height="508" rx="126" fill="none" stroke="#4e5058" stroke-width="2.5" stroke-opacity="0.3"/>
+
+  <g stroke="url(#emblemTech)" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    
+    <path d="M 130,150 H 210 V 195 L 180,225 H 130 Z" fill="url(#emblemTech)"/>
+    
+    <path d="M 382,150 H 302 V 195 L 332,225 H 382 Z" fill="url(#emblemTech)"/>
+
+    <path d="
+      M 160,270 
+      H 215 
+      V 230 
+      H 297 
+      V 270 
+      H 352 
+      L 352,320
+      L 312,360 
+      H 272 
+      V 305 
+      H 240 
+      V 360 
+      H 200 
+      L 160,320 
+      Z" 
+      fill="url(#emblemTech)"/>
+      
+  </g>
+</svg>

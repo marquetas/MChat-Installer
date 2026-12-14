@@ -1,0 +1,61 @@
+{
+  "name": "mchat-desktop",
+  "version": "1.0.1",
+  "main": "electron/main.js",
+  "author": "Mdev",
+  "description": "Instalador MChat",
+  "scripts": {
+    "desktop": "electron .",
+    "build-desktop": "electron-builder --win nsis",
+    "publish-desktop": "electron-builder --win nsis --publish always"
+  },
+  "dependencies": {
+    "electron-store": "^10.1.0",
+    "electron-updater": "^6.6.2"
+  },
+  "devDependencies": {
+    "electron": "^42.3.1",
+    "electron-builder": "26.15.2"
+  },
+  "build": {
+    "appId": "com.mchat.desktop",
+    "productName": "MChat",
+    "executableName": "MChat",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "**/*"
+    ],
+    "asar": true,
+    "icon": "electron/assets/logo.ico",
+    "win": {
+      "target": "nsis",
+      "icon": "electron/assets/logo.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "perMachine": false,
+      "installerIcon": "electron/assets/logo.ico",
+      "uninstallerIcon": "electron/assets/logo.ico",
+      "deleteAppDataOnUninstall": false
+    },
+    "protocols": [
+      {
+        "name": "MChat",
+        "schemes": [
+          "mchat"
+        ]
+      }
+    ],
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "marquetas",
+        "repo": "MChat-Installer"
+      }
+    ],
+    "artifactName": "${productName} Setup ${version}.${ext}"
+  }
+}

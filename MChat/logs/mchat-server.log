@@ -1,0 +1,41 @@
+[2026-06-10T12:31:24.421Z] [INFO] MarblockChat running on https://0.0.0.0:3000 kind=console-log
+[2026-06-10T12:31:24.432Z] [INFO] server started scheme=https port=3000 https=true envFile=true resendConfigured=true emailFrom=MChat <support@marblock.es.eu.org>
+[2026-06-10T12:41:59.732Z] [INFO] MarblockChat running on https://0.0.0.0:3000 kind=console-log
+[2026-06-10T12:41:59.743Z] [INFO] server started scheme=https port=3000 https=true envFile=true resendConfigured=true emailFrom=MChat <support@marblock.es.eu.org>
+[2026-06-10T13:49:48.887Z] [INFO] MarblockChat running on https://0.0.0.0:3000 kind=console-log
+[2026-06-10T13:49:48.898Z] [INFO] server started scheme=https port=3000 https=true envFile=true resendConfigured=true emailFrom=MChat <support@marblock.es.eu.org>
+[2026-06-11T09:57:27.645Z] [INFO] MarblockChat running on https://0.0.0.0:3000 kind=console-log
+[2026-06-11T09:57:27.656Z] [INFO] server started scheme=https port=3000 https=true envFile=true resendConfigured=true emailFrom=MChat <support@marblock.es.eu.org>
+[2026-06-11T11:27:18.547Z] [INFO] MarblockChat running on https://0.0.0.0:3000 kind=console-log
+[2026-06-11T11:27:18.558Z] [INFO] server started scheme=https port=3000 https=true envFile=true resendConfigured=true emailFrom=MChat <support@marblock.es.eu.org>
+[2026-06-11T11:31:43.145Z] [INFO] password reset request received emailDomain=gmail.com hasEmail=true ip=188.114.111.253
+[2026-06-11T11:31:43.164Z] [INFO] password reset email send attempt to=marcosrami907@gmail.com resetUrl=https://marblock.es.eu.org/reset-password?token=d09810dd06236267138af9452c0739d933a2b4fbe89f80904049abc53577586f
+[2026-06-11T11:31:44.025Z] [INFO] password reset email provider response provider=resend to=marcosrami907@gmail.com id=3b5a3f55-54a3-47d6-be3a-696ec4a99e06
+[2026-06-11T11:31:44.026Z] [INFO] password reset email sent to=marcosrami907@gmail.com provider=resend
+[2026-06-11T11:39:42.169Z] [INFO] MarblockChat running on https://0.0.0.0:3000 kind=console-log
+[2026-06-11T11:39:42.180Z] [INFO] server started scheme=https port=3000 https=true envFile=true resendConfigured=true emailFrom=MChat <support@marblock.es.eu.org>
+[2026-06-11T11:54:00.366Z] [INFO] MarblockChat running on https://0.0.0.0:3000 kind=console-log
+[2026-06-11T11:54:00.377Z] [INFO] server started scheme=https port=3000 https=true envFile=true resendConfigured=true emailFrom=MChat <support@marblock.es.eu.org>
+[2026-06-11T12:04:47.206Z] [INFO] MarblockChat running on https://0.0.0.0:3000 kind=console-log
+[2026-06-11T12:04:47.217Z] [INFO] server started scheme=https port=3000 https=true envFile=true resendConfigured=true emailFrom=MChat <support@marblock.es.eu.org>
+[2026-06-11T12:07:36.662Z] [INFO] MarblockChat running on https://0.0.0.0:3000 kind=console-log
+[2026-06-11T12:07:36.673Z] [INFO] server started scheme=https port=3000 https=true envFile=true resendConfigured=true emailFrom=MChat <support@marblock.es.eu.org>
+[2026-06-11T12:15:27.019Z] [INFO] MarblockChat running on https://0.0.0.0:3000 kind=console-log
+[2026-06-11T12:15:27.030Z] [INFO] server started scheme=https port=3000 https=true envFile=true resendConfigured=true emailFrom=MChat <support@marblock.es.eu.org>
+[2026-06-12T06:30:50.303Z] [INFO] MarblockChat running on https://0.0.0.0:3000 kind=console-log
+[2026-06-12T06:30:50.321Z] [INFO] server started scheme=https port=3000 https=true envFile=true resendConfigured=true emailFrom=MChat <support@marblock.es.eu.org>
+[2026-06-12T06:37:41.638Z] [INFO] MarblockChat running on https://0.0.0.0:3000 kind=console-log
+[2026-06-12T06:37:41.649Z] [INFO] server started scheme=https port=3000 https=true envFile=true resendConfigured=true emailFrom=MChat <support@marblock.es.eu.org>
+[2026-06-12T06:48:27.475Z] [INFO] MarblockChat running on https://0.0.0.0:3000 kind=console-log
+[2026-06-12T06:48:27.486Z] [INFO] server started scheme=https port=3000 https=true envFile=true resendConfigured=true emailFrom=MChat <support@marblock.es.eu.org>
+[2026-06-12T06:48:36.304Z] [INFO] MarblockChat running on https://0.0.0.0:3000 kind=console-log
+[2026-06-12T06:48:36.315Z] [INFO] server started scheme=https port=3000 https=true envFile=true resendConfigured=true emailFrom=MChat <support@marblock.es.eu.org>
+[2026-06-12T09:03:22.054Z] [INFO] MarblockChat running on https://0.0.0.0:3000 kind=console-log
+[2026-06-12T09:03:22.065Z] [INFO] server started scheme=https port=3000 https=true envFile=true resendConfigured=true emailFrom=MChat <support@marblock.es.eu.org>
+[2026-06-12T09:47:38.834Z] [INFO] MarblockChat running on https://0.0.0.0:3000 kind=console-log
+[2026-06-12T09:47:38.845Z] [INFO] server started scheme=https port=3000 https=true envFile=true resendConfigured=true emailFrom=MChat <support@marblock.es.eu.org>
+[2026-06-13T00:04:02.527Z] [INFO] password reset request received emailDomain=gmail.com hasEmail=true ip=162.158.120.130
+[2026-06-13T00:04:02.546Z] [INFO] password reset email send attempt to=poseteijidokike@gmail.com resetUrl=https://marblock.es.eu.org/reset-password?token=1ee5af826c8cb0a721ea990ce548788b90ad3a98f489c4d83a53a79380c5b4f2
+[2026-06-13T00:04:03.579Z] [INFO] password reset email provider response provider=resend to=poseteijidokike@gmail.com id=2b088100-1d74-4eda-80c4-ecc6d2092ff3
+[2026-06-13T00:04:03.579Z] [INFO] password reset email sent to=poseteijidokike@gmail.com provider=resend
+[2026-06-13T00:06:00.920Z] [ERROR] Error: {"name":"TypeError","message":"ev.target.closest is not a function","stack":"bindEvents/<@https://marblock.es.eu.org/src/app.js:1515:33\n"} kind=client-error userId=c03a3cd1-241a-487c-a025-7ffad75afaed url=https://marblock.es.eu.org/dm/99d0ec2c-fece-4e9f-8f79-bff9a65f8af5 route=/dm/99d0ec2c-fece-4e9f-8f79-bff9a65f8af5 context=window.error userAgent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0 extra={"filename":"https://marblock.es.eu.org/src/app.js","lineno":1515,"colno":33}

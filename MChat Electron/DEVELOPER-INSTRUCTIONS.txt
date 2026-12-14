@@ -1,0 +1,77 @@
+MChat Desktop v0.7 - instrucciones para el frontend
+
+Disponible en Electron:
+
+window.desktopSettings
+- getStartup()
+- setStartup(enabled)
+- getMinimizeToTray()
+- setMinimizeToTray(enabled)
+- getRunInBackground()
+- setRunInBackground(enabled)
+
+window.desktopNotifications
+- notify({ title, body, silent? })
+- setUnreadCount(count)
+- clearUnreadCount()
+
+window.mchatDesktop
+- isDesktop
+- version
+- platform
+- getAppInfo()
+- openExternal(url)
+- showWindow()
+- hideWindow()
+- getInitialDeepLink()
+- onDeepLink(callback)
+
+Cambios importantes:
+- "Iniciar con Windows" vuelve a estar disponible en el menú de bandeja.
+- Debe seguir gestionándose también desde Ajustes -> Aplicación.
+- La sección desktop puede seguir ocultándose con:
+  const isDesktop = !!window.mchatDesktop?.isDesktop;
+
+Notificaciones:
+- Electron ya muestra notificaciones nativas con window.desktopNotifications.notify(...).
+- Para que aparezcan al recibir un mensaje, el frontend debe llamar a esa API cuando llegue un evento nuevo de Socket.IO.
+- La versión desktop intenta además detectar eventos Socket.IO comunes por detrás como apoyo, pero el flujo correcto sigue siendo invocar la API desde el frontend.
+
+Lo que tiene que hacer el frontend:
+1) Ajustes -> Aplicación
+   - Leer los valores iniciales con getStartup/getMinimizeToTray/getRunInBackground.
+   - Guardar cambios llamando a los setters.
+   - Ocultar la sección en navegador normal.
+
+2) Notificaciones nativas
+   - Cuando llegue un mensaje de Socket.IO y el usuario no tenga el chat abierto o la ventana esté sin foco:
+     window.desktopNotifications.notify({
+       title: 'Nuevo mensaje',
+       body: 'Nombre: mensaje'
+     });
+
+3) Contador de no leídos
+   - Sumar el contador cuando llegue un mensaje sin leer.
+   - Llamar:
+     window.desktopNotifications.setUnreadCount(totalUnreads);
+   - Al abrir un chat o marcar como leído:
+     window.desktopNotifications.clearUnreadCount();
+
+4) Deep links
+   - Leer al iniciar:
+     const link = await window.mchatDesktop.getInitialDeepLink();
+   - Escuchar nuevos enlaces:
+     const off = window.mchatDesktop.onDeepLink((link) => { ... });
+   - Formato recomendado:
+     mchat://chat/<id>
+     mchat://user/<id>
+
+5) Primera ejecución
+   - La ventana informativa de primer arranque se ha eliminado.
+
+6) Logs
+   - %APPDATA%\MChat\logs\mchat-desktop.log
+
+7) UI limpia
+   - Eliminar cualquier texto visible del tipo "Preferencias de MChat Desktop" o ayudas de logs dentro de la pantalla de ajustes desktop.
+   - Mantener la sección limpia y compacta.

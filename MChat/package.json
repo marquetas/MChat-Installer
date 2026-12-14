@@ -1,0 +1,23 @@
+{
+  "name": "marblockchat",
+  "version": "1.1.10",
+  "private": true,
+  "description": "MarblockChat - realtime social communication platform",
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js",
+    "certs": "node server/utils/tls.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.10.0",
+    "bcryptjs": "^2.4.3",
+    "cookie": "^1.0.2",
+    "express": "^4.21.2",
+    "multer": "^2.0.2",
+    "socket.io": "^4.8.1",
+    "uuid": "^11.1.0"
+  }
+}
