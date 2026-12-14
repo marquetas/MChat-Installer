@@ -1,3 +1,5 @@
+PARA EJECUTAR
+
 
 1. Instala Node.js LTS
 2. Copia la carpeta dentro de tu proyecto MChat
@@ -10,3 +12,7 @@
 
 RESULTADO:
 dist/MChat Setup.exe
+
+
+
+Se ha publicado todo el código del pequeño proyecto que hice durante las prácticas, facil de usar y solo lo hice por entretenimiento.
